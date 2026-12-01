@@ -1,10 +1,7 @@
 package p2;
 import p1.A;
-
 // import static p1.A.f5
-
 public class Test  {
-
 	public static void main(String[] args) {
 		A a1=new A();
 		//System.out.println(a1.x);   // x is private
@@ -27,9 +24,6 @@ public class Test  {
 		d1.f3();
 		d1.f4();  --> Works
 		*/
-
 		d1.methodD();
-
 	}
-	
 }

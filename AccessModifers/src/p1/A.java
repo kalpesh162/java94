@@ -1,5 +1,4 @@
 package p1;
-
 public class A{
 	private int x=11;
 	int y=22;
