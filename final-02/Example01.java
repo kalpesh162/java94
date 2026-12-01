@@ -14,7 +14,8 @@ public class Example01{
        
         int arr[]={11,22,33,44,55};
 
-        final int ref[]={1,2,3,4,5};
+        final int ref[]={1,2,3,4,5};  // ref is final we can not assign new array to ref
+         ref[0]=11;  // that will modify record as 1 to 11 in ref array
         get(arr);
 
     }
