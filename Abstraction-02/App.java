@@ -2,13 +2,10 @@ interface Instrument{   // Instrument is a Type
 	   int x=11;  // public static final int x=11;
 	  void play();  // public abstract void play();
 }
-
 /*
 abstract class Guitar implements Instrument{
-
 }
 */
-
 class Guitar implements Instrument{
 		@Override
 		public void play(){
@@ -29,7 +26,7 @@ class Flute implements Instrument{
 }
 
 public class App{
-    
+    //
 	 static void tune(Instrument i){
 	 	  i.play();
 	 }
