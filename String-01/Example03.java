@@ -12,6 +12,9 @@ public class Example03  {
 		// If we try to modify String Object new Object (String) will be created 
 		// existing Object wont be change
 		// thats called immutability
+
+		
+
 	}
 	
 }
