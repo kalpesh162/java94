@@ -15,6 +15,5 @@ public class Example03{
 		System.out.println(str1.compareTo(str3));  // 65  -  71 = -6
 		System.out.println(str3.compareTo(str1));  // 75  -  65 =  6
 
-
 	}
 }

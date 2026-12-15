@@ -1,6 +1,6 @@
 import java.util.Arrays;
 public class Example02 {
-
+    // convert char[]  to  String
 	public static void main(String[] args) {
 		//static String	copyValueOf(char[] data)
 

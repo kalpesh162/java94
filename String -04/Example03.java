@@ -15,9 +15,7 @@ public class Example03 {
 
 		String res=String.format("%-5d %-20s %-4.2f ",age,name,marks);
 		System.out.println(res);
-
 		//byte[]	getBytes()
-
 		String s1="ABCD";
 		byte arr[]=s1.getBytes();
 		for(byte val:arr)
