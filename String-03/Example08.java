@@ -6,6 +6,8 @@ public class Example08  {
 			String s3="Hello"+"Bye";
 			String s2="HelloBye";
 
+			// String constant computation happens at compile time
+			// s1+"Bye"  --> (s1 ref(varaible))+bye  new OBject  (HelloBye) heap Area
 			if(s3.equals(s2)){
 			System.out.println("Equal");
 			}
