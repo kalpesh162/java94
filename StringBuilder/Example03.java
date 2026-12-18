@@ -5,7 +5,7 @@ public class Example03  {
 		StringBuilder sb=new StringBuilder("Hello");
 
 		//char charAt(int index)
-		//public int indexOf(String str)
+		//public int indexOf(String str)  
 
 		System.out.println(sb.indexOf("l"));
 

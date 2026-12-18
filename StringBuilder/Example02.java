@@ -12,6 +12,13 @@ public class Example02  {
 		sb.append("A");
 		System.out.println(sb.capacity()); 
 
+		// NEW Capacity = CC * 2+2
+
+		StringBuilder sb1=new StringBuilder(100);
+
+		
+
+
 
 
 
