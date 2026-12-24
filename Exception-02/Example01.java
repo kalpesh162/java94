@@ -1,5 +1,4 @@
 public class Example01  {
-
 	public static void main(String[] args) {
 		
 		int arr[]={11,22,0,55};

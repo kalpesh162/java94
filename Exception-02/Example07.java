@@ -17,3 +17,4 @@ public class Example07  {
 
 // UnChecked Exception need not to be propagate
 // They automaticalluy
+
